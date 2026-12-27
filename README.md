@@ -1,3 +1,10 @@
+> [!CAUTION]
+> **OLD, BROKEN VERSION. DO NOT USE.**
+>
+> This repository is retired and archived. Do not copy it, build from it, deploy it, or use it as a reference for new work. This applies to every branch, including `main`.
+>
+> Its replacement is `cloudflare-agentic-backend-template`.
+
 # Cloudflare Agentic Foundation v2.5
 
 Production-ready monorepo template for AI-powered SaaS applications on Cloudflare's edge network.
